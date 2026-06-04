@@ -242,5 +242,9 @@ Note: Vite proxies API requests `/api` to the backend locally using `vite.config
 
 ## 12. Explanation Video
  - **Youtube Link**: https://youtu.be/_1JoKMj63Fg?si=AH4Z3YR7026dNUtv
----
+
+## 13. Deployment Links
+ - **Frontend Link**: https://url-ecru.vercel.app
+ - **Backend Link**: https://url-gxdd.onrender.com
+   
 This project is a part of a hackathon run by https://katomaran.com
