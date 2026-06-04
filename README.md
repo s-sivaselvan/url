@@ -240,5 +240,7 @@ Note: Vite proxies API requests `/api` to the backend locally using `vite.config
 - **A/B URL Split Testing**: Distribute a single short link across multiple target URLs using predefined weighted ratios to run optimization tests.
 - **Browser Push Click Notifications**: Provide real-time webhooks or browser notifications whenever specific critical short links receive click traffic.
 
+## 12. Explanation Video
+ - **Youtube Link**: https://youtu.be/_1JoKMj63Fg?si=AH4Z3YR7026dNUtv
 ---
 This project is a part of a hackathon run by https://katomaran.com
