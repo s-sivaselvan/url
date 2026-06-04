@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased selection:bg-brand-500 selection:text-white;
+  }
+}
+
+/* Ensure document can scroll when content exceeds viewport */
+html, body, #root {
+  height: 100%;
+}
+
+/* Glassmorphism card utilities */
+.glass-panel {
+  background: rgba(30, 41, 59, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-panel-hover {
+  @apply transition-all duration-300 hover:bg-slate-800/60 hover:border-slate-700/50 hover:shadow-lg hover:shadow-brand-500/5;
+}
+
+/* Premium gradient borders */
+.gradient-border {
+  position: relative;
+  border-radius: 0.75rem;
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  padding: 1px;
+}
+
+.gradient-border-content {
+  @apply bg-slate-900 rounded-[11px] h-full w-full;
+}
+
+/* Custom Scrollbar for dashboards */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f1724; /* slate-950 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #111827; /* slate-900 */
+  border-radius: 9999px;
+  transition: background-color 0.15s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99,102,241,0.45); /* subtle brand hover */
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

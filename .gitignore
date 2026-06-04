@@ -1,0 +1,29 @@
+# Root .gitignore for the repository
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+coverage/
+
+# Misc
+.DS_Store
+.cache/

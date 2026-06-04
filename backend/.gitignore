@@ -1,0 +1,24 @@
+# Backend .gitignore
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Runtime
+pids/
+*.pid
+
+# Coverage
+coverage/
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
