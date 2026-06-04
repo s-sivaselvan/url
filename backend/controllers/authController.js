@@ -64,7 +64,7 @@ exports.register = async (req, res, next) => {
       username,
     });
 
-    sendTokenResponse(user, 217, res); // 201 Created or 200
+    sendTokenResponse(user, 201, res); // 201 Created or 200
   } catch (err) {
     next(err);
   }
